@@ -3,14 +3,14 @@
 _(Subject to change)_
 
 1. **Tuesday 4/7/2020** 
-<!---  
-    - **Due:** Check your [installations](https://github.com/ndm736/ME433_2019/wiki/Installations) and make a git account and a [repo](https://github.com/ndm736/ME433_2019/wiki/Github)   
-    - **In class:**
-        * Getting to know the [PIC32MX250F128B](https://www.microchip.com/wwwproducts/en/PIC32MX250F128B) 
+    - **Due:** 
+        * Check your [installations](https://github.com/ndm736/ME433_2020/wiki/Installations) and make a github account and a [repo for homeworks](https://github.com/ndm736/ME433_2020/wiki/Github)   
+        * Join the ME433 Recipe Bookdown repo and [enter your recipe](https://github.com/ndm736/ME433_2020/wiki/Recipebookdown)
+    - **Lectures:**
+        * Getting to know the [PIC32MX170F256B](https://www.microchip.com/wwwproducts/en/PIC32MX170F256B) 
         * Using a [voltage regulator](https://www.st.com/en/power-management/l4931.html)  
-        * [Making a PIC32 circuit from scratch](https://github.com/ndm736/ME433_2019/wiki/PIC32MX250) 
-    - **Assignment:** [Build and program a PIC32MX250F128B circuit](https://github.com/ndm736/ME433_2019/wiki/HW1) 
---->  
+        * [Making a PIC32 circuit from scratch](https://github.com/ndm736/ME433_2020/wiki/PIC32MX170) 
+    - **Assignment:** [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)  
 
 2. **Thursday 4/9/2020**
 <!--  
