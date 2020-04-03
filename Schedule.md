@@ -10,7 +10,8 @@ _(Subject to change)_
         * Getting to know the [PIC32MX170F256B](https://www.microchip.com/wwwproducts/en/PIC32MX170F256B) 
         * Using a [voltage regulator](https://www.st.com/en/power-management/l4931.html)  
         * [Making a PIC32 circuit from scratch](https://github.com/ndm736/ME433_2020/wiki/PIC32MX170) 
-    - **Assignment:** [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)  
+    - **Assignment:** 
+        * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)  
 
 2. **Thursday 4/9/2020**
 <!--  
