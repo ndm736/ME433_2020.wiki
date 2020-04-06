@@ -1,6 +1,6 @@
 Some of you may be familiar with Github already. If you are, make a repository and add me as a collaborator (ndm736). 
 
-Github is a website that helps with version control, specifically [GIt](https://git-scm.com/). There are other types of version control software, but the idea behind them is the same. Version control lts you track your changes and work collaboratively on the same project at the same time without accidentally undoing what your teammates are working on.
+Github is a website that helps with version control, specifically [Git](https://git-scm.com/). There are other types of version control software, but the idea behind them is the same. Version control lets you track your changes and work collaboratively on the same project at the same time without accidentally undoing what your teammates are working on. Version control is used in most engineering firms, so you should be familiar with it. We will use just some of the most basic functionalities on Github, but hopefully it will inspire you to learn a little more about it.
 
 First, go to [https://github.com/](https://github.com/) and Sign up. All of your code and projects will be associated with your Username, so make it something cool. Once you have an account, use the website to make a new Repository. A repository, or repo, is the folder that stores your project. Call it ME433 or AdvancedMechatronics or something that will make it obvious to me that it is for this class.
 
@@ -15,5 +15,7 @@ A few notes:
 * Your pushes are timestamped! That means I can see them. I'm not going to use this information for anything, but it is [interesting to see patterns.](https://writings.stephenwolfram.com/2012/03/the-personal-analytics-of-my-life/)
 * Github is really only meant for text based files, like code. But we will cheat and add images and pdfs.
 * It is difficult to delete files once they have been pushed. That is the whole point. Make sure you are posting appropriate content.
-* There is also a CLI (command line interface) for doing all of the git instructions. The Github Desktop app can't resolve all potential problems, sometimes it take come command line work.
+* There is also a CLI (command line interface) for doing all of the git instructions. The Github Desktop app can't resolve all potential problems, sometimes it takes some command line work.
+
+The more interesting features of git, including branching and merging, we will skip over, because you are the only one working on your repo. If you ever get stuck, just make a copy of your important files, delete the repo, and start over.
 
