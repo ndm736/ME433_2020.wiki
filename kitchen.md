@@ -6,7 +6,7 @@ The repo with the content is [https://github.com/ndm736/ME433.Kitchen](https://g
 
 - Clone the repo using Github Desktop (or the CLI if you are using that).
 - Add a new file to the recipes folder, with a .md extension.
-- Edit the file with a text editor, enter your recipe. [This[(https://raw.githubusercontent.com/pages-themes/dinky/master/index.md) raw markdown looks like [this](https://pages-themes.github.io/dinky/) when published.
+- Edit the file with a text editor, enter your recipe. [This](https://raw.githubusercontent.com/pages-themes/dinky/master/index.md) raw markdown looks like [this](https://pages-themes.github.io/dinky/) when published.
 - Edit index.md to add a link to your recipe.
 - Commit and push your changes.
 - Wait a minute or two for the site to update, and check what it looks like at [https://ndm736.github.io/ME433.Kitchen/](https://ndm736.github.io/ME433.Kitchen/)
