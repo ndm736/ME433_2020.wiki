@@ -6,24 +6,18 @@ _(Subject to change)_
     - **Due:** 
         * Check the components in your [Lab Kit](https://docs.google.com/spreadsheets/d/1LNoWd6ho_aR6mMdlvLL9amLSBJjJUkYsnl7Tgt2D1AQ/edit?usp=sharing)
         * Check your [installations](https://github.com/ndm736/ME433_2020/wiki/Installations) and make a github account and a [repo for homeworks](https://github.com/ndm736/ME433_2020/wiki/Github)   
+    - **Assignment:**
         * Join the ME433.Kitchen repo and [enter your recipe](https://github.com/ndm736/ME433_2020/wiki/kitchen)
+
+2. **Thursday 4/9/2020**
+    - **Due:** 
+        * [Your recipe in the ME433 Kitchen](https://github.com/ndm736/ME433_2020/wiki/kitchen)
     - **Lectures:**
         * Getting to know the [PIC32MX170F256B](https://www.microchip.com/wwwproducts/en/PIC32MX170F256B) 
         * Using a [voltage regulator](https://www.st.com/en/power-management/l4931.html)  
         * [Making a PIC32 circuit from scratch](https://github.com/ndm736/ME433_2020/wiki/PIC32MX170) 
     - **Assignment:** 
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)  
-
-2. **Thursday 4/9/2020**
-<!--  
-    - **Due:** [Build and program a PIC32MX250F128B circuit](https://github.com/ndm736/ME433_2019/wiki/HW1)    
-    - **In class:** 
-        * [EAGLE CAD](https://github.com/ndm736/ME433_2019/wiki/EAGLECAD) 
-        * [EAGLE schematics](https://github.com/ndm736/ME433_2019/wiki/EAGLEschematics) 
-        * [EAGLE layouts](https://github.com/ndm736/ME433_2019/wiki/EAGLElayouts) 
-        * [EAGLE libraries](https://github.com/ndm736/ME433_2019/wiki/EAGLElibraries)    
-    - **Assignment:** [Design a PIC32MX270F256D library and schematic](https://github.com/ndm736/ME433_2019/wiki/HW2)
---> 
 
 3. **Tuesday 4/14/2020**
 <!--  
