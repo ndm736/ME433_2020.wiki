@@ -6,7 +6,7 @@ _(Subject to change)_
     - **Due:** 
         * Check the components in your [Lab Kit](https://docs.google.com/spreadsheets/d/1LNoWd6ho_aR6mMdlvLL9amLSBJjJUkYsnl7Tgt2D1AQ/edit?usp=sharing)
         * Check your [installations](https://github.com/ndm736/ME433_2020/wiki/Installations) and make a github account and a [repo for homeworks](https://github.com/ndm736/ME433_2020/wiki/Github)   
-        * Join the ME433 Recipe Bookdown repo and [enter your recipe](https://github.com/ndm736/ME433_2020/wiki/Recipebookdown)
+        * Join the ME433.Kitchen repo and [enter your recipe](https://github.com/ndm736/ME433_2020/wiki/kitchen)
     - **Lectures:**
         * Getting to know the [PIC32MX170F256B](https://www.microchip.com/wwwproducts/en/PIC32MX170F256B) 
         * Using a [voltage regulator](https://www.st.com/en/power-management/l4931.html)  
