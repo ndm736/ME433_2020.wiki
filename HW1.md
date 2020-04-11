@@ -19,9 +19,9 @@ These are the minimum connections necessary to make the PIC work, but with no in
 Build the circuit as neatly as you can, we will use it all quarter. Power your board and make sure the 3.3V is still the correct value (no shorts). **Take a photo of your circuit diagram and a photo of your circuit**.
 
 ### Program the PIC32
-Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXprojects, your should redirect it to the HW1 folder in your repo. Copy the [code template](link to code) over the main.c file. I left the pragma values in the template as Xs. Microchip doesn't put these pragma values in the datasheet, instead their definitions are part of the XC32 compiler. The documentation is in an html file, something like
+Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, your should redirect it to the HW1 folder in your repo. Copy the [code template](link to code) over the main.c file. I left the pragma values in the template as Xs. Microchip doesn't put these pragma values in the datasheet, instead their definitions are part of the XC32 compiler. The documentation is in an html file, something like
 
-(something)/Microchip/xc32/v2.40/docs/config_docs/32mx170f256b.html
+(some installation path)/Microchip/xc32/v5.35/docs/config_docs/32mx170f256b.html
 
 Find the appropriate pragma values and put them in your code. At this point you can compile and program the PIC by pressing the downwards green arrow. There are many ways this can generate an error, from syntax errors in the code, not connecting the Snap to 3.3V and GND, not connecting the Snap to the programming pins, not powering the PIC completely.
 
@@ -29,7 +29,7 @@ When the PIC programs successfully, add code that does the following:
 * initializes B4 as input and A4 as output that is initially off.
 * in the infinite loop, if the value of B4 is pushed, turn on A4 for 0.5s, off for 0.5s, on for 0.5s, and off for 0.5s (so two one-second square wave blinks).
 ** Upload your code to your repo, and take a video of your blinking LED, also showing an nScope trace that proves your LED is on for exactly 0.5s in the video.**
-Remember that the TRISx SFR controls whether a pin is an input (1) or an output (0). The PORTx SFR is read to determine if an input pin is on (1) or off (0). The LATx SFR sets whether an output pin is high (1) or low (0). The function _CP0_SET_TIMER(value) sets the value of the core timer, and _CP0_GET_TIMER() returns the value of the timer, which ticks at half the system clock (we are using 48MHz). Typically a delay function sets the core timer to 0, then in a while loop gets the value of the core timer and compares it to the number of ticks necessary to wait the correct amount of time.
+Remember that the TRISx SFR controls whether a pin is an input (1) or an output (0). The PORTx SFR is read to determine if an input pin is on (1) or off (0). The LATx SFR sets whether an output pin is high (1) or low (0). The function _CP0_SET_COUNT(value) sets the value of the core timer, and _CP0_GET_COUNT() returns the value of the timer, which ticks at half the system clock (we are using 48MHz for sys clock). Typically a delay function sets the core timer to 0, then in a while loop gets the value of the core timer and compares it to the number of ticks necessary to wait the correct amount of time. Note that the MPLAB X IDE has autocompletion, so as you type something like TRISBbits. the available bits appear! You can also right-click on a SFR or function and go to the definition, and the IDE will open up the file where it is defined. Very useful! 
 
 
 
