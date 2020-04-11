@@ -19,7 +19,7 @@ These are the minimum connections necessary to make the PIC work, but with no in
 Build the circuit as neatly as you can, we will use it all quarter. Power your board and make sure the 3.3V is still the correct value (no shorts). **Take a photo of your circuit diagram and a photo of your circuit**.
 
 ### Program the PIC32
-Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, your should redirect it to the HW1 folder in your repo. Copy the [code template](link to code) over the main.c file. I left the pragma values in the template as Xs. Microchip doesn't put these pragma values in the datasheet, instead their definitions are part of the XC32 compiler. The documentation is in an html file, something like
+Start a new project in the MPLABX IDE. By default the project is saved to a folder called MPLABXProjects, your should redirect it to the HW1 folder in your repo. Copy the [code template](https://github.com/ndm736/ME433_2020/blob/master/main_template.c) over the main.c file. I left the pragma values in the template as Xs. Microchip doesn't put these pragma values in the datasheet, instead their definitions are part of the XC32 compiler. The documentation is in an html file, something like
 
 (some installation path)/Microchip/xc32/v5.35/docs/config_docs/32mx170f256b.html
 
