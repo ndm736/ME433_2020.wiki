@@ -24,49 +24,49 @@ _(Subject to change)_
     - **Due:** 
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)
     - **Lectures:**
-        *
+        * Intro to SPI
     - **Assignment:** 
-        * 
+        * SPI DAC
 
 4. **Thursday 4/16/2020**
-<!--  
-    - **Due:** [HW3 - Complete PCB](https://github.com/ndm736/ME433_2019/wiki/HW3)  
-    - **In class:** 
-        * [SPI](https://github.com/ndm736/ME433_2019/wiki/SPI)   
-    - **Assignment:** [HW4 - SPI DAC](https://github.com/ndm736/ME433_2019/wiki/HW4)
---> 
+    - **Due:** 
+        * SPI DAC
+    - **Lectures:**
+        * Intro to I2C
+    - **Assignment:** 
+        * I2C IO expander
 
 5. **Tuesday 4/21/2020**
-<!--  
-    - **Due:** [HW4 - SPI DAC](https://github.com/ndm736/ME433_2019/wiki/HW4)  
-    - **In class:** 
-        * [I2C](https://github.com/ndm736/ME433_2019/wiki/I2C)    
-    - **Assignment:** [HW5 - I2C IO](https://github.com/ndm736/ME433_2019/wiki/HW5)
---> 
+    - **Due:** 
+        * I2C IO expander
+    - **Lectures:**
+        * I2C OLED display
+    - **Assignment:** 
+        * Display
 
 6. **Thursday 4/23/2020**
-<!--  
-    - **Due:**  [HW5 - I2C IO](https://github.com/ndm736/ME433_2019/wiki/HW5)  
-    - **In class:**  
-        * [TFT LCD](https://github.com/ndm736/ME433_2019/wiki/TFTLCD)   
-    - **Assignment:** [HW6 - LCD](https://github.com/ndm736/ME433_2019/wiki/HW6)
--->  
+    - **Due:** 
+        * Display
+    - **Lectures:**
+        * IMU
+    - **Assignment:** 
+        * IMU
 
 7. **Tuesday 4/28/2020**
-<!--  
-    - **Due:** [HW6 - LCD](https://github.com/ndm736/ME433_2019/wiki/HW6)  
-    - **In class:** 
-        * [IMU](https://github.com/ndm736/ME433_2019/wiki/IMU) 
-    - **Assignment:** [HW7 - IMU](https://github.com/ndm736/ME433_2019/wiki/HW7)
--->
+    - **Due:** 
+        * IMU
+    - **Lectures:**
+        * file system and sd card
+    - **Assignment:** 
+        * sd card data logger
 
 8. **Thursday 4/30/2020**
-<!--  
-    - **Due:** [HW7 - IMU](https://github.com/ndm736/ME433_2019/wiki/HW7)    
-    - **In class:** 
-        * [Harmony](https://github.com/ndm736/ME433_2019/wiki/Harmony)       
-    - **Assignment:** [HW8 - Harmony](https://github.com/ndm736/ME433_2019/wiki/HW8)
--->  
+    - **Due:** 
+        * sd card data logger
+    - **Lectures:**
+        * Vibration motor
+    - **Assignment:** 
+        * Vibration motor frequency analysis
 
 9. **Tuesday 5/5/2020**
 <!--  
