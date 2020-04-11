@@ -6,10 +6,10 @@ Take a look at the [L4931 datasheet](https://www.st.com/resource/en/datasheet/l4
 Note that the nScope needs to have the same ground as the voltage regulator (common ground). It is also a good idea to connect GND and 3.3V to both power rails on your breadboard, we'll use them a lot. 5V will not be used very often, it does not need a power rail.
 
 ### Build the PIC32 circuit
-As you should always do, first draw a circuit diagram of the voltage regulator and [PIC32MX170F256B](http://ww1.microchip.com/downloads/en/DeviceDoc/PIC32MX1XX2XX%20283644-PIN_Datasheet_DS60001168L.pdf). This is a big circuit. [This image](pin cheat sheet) is a useful cheat sheet.
+As you should always do, first draw a circuit diagram of the voltage regulator and [PIC32MX170F256B](http://ww1.microchip.com/downloads/en/DeviceDoc/PIC32MX1XX2XX%20283644-PIN_Datasheet_DS60001168L.pdf). This is a big circuit. [This image](https://github.com/ndm736/ME433_2020/blob/master/images/pic32mx170_pins.png) is a useful cheat sheet.
 * Connect all VDD pins to 3.3V, all VSS pins to GND. Each VDD pin gets a 0.1uF or 1uF capacitor to GND (either value works). The capacitor is supposed to be as close to the pins as possible, to suppress noise that might make the PIC turn off if the power line fluctuates. 
 * Connect the VCAP pin to a 10uF capacitor to GND, note that the 10uF capacitor is polarized. 
-* Use the long header pins to connect the [MPLAB Snap programmer](image of snap) to the breadboard. Connect the Snap VDD to 3.3V and GND to GND. Connect PGED to PGED1 and PGEC to PGEC1 of the PIC. Connect the Snap MCLR to MCLR of the PIC. 
+* Use the long header pins to connect the [MPLAB Snap programmer](https://github.com/ndm736/ME433_2020/blob/master/images/snap_pinout.png) to the breadboard. Pin one of the Snap is labeled with a white triangle. Connect the Snap VDD to 3.3V and GND to GND. Connect PGD to PGED1 and PGC to PGEC1 of the PIC. Connect the Snap MCLR to MCLR of the PIC. 
 * Connect MCLR to a 10k pull-up resistor and a pushbutton to GND, this is the Reset button. 
 * Connect the PIC OSC1 and OSC2 pins to the outside pins of the [8MHz resonator](https://www.digikey.com/products/en?keywords=490-1212-ND), and the center pin of the resonator to GND. The wires that connect the resonator to the PIC should be the same length and the resonator should be as close to the PIC as you can make it.
 These are the minimum connections necessary to make the PIC work, but with no inputs or outputs it is hard to tell, so we'll add an LED and a User button.
