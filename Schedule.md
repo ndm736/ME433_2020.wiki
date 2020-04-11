@@ -15,20 +15,18 @@ _(Subject to change)_
     - **Lectures:**
         * Recap on using [tools](https://youtu.be/fmvRN1_Uxqs)  
         * Using a [voltage regulator](https://youtu.be/GofhFXlrIYo)  
-        * [Minimum connections](youtube link) for the PIC32MX270F256B
-        * [Programming](youtube link) the PIC32MX270F256B
+        * [Minimum connections](youtube link) for the PIC32MX170F256B
+        * [Programming](youtube link) the PIC32MX170F256B
     - **Assignment:** 
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)  
 
 3. **Tuesday 4/14/2020**
-<!--  
-    - **Due:** [Design a PIC32MX270F256D library and schematic](https://github.com/ndm736/ME433_2019/wiki/HW2)   
-    - **In class:** 
-        * [EAGLE error checking](https://github.com/ndm736/ME433_2019/wiki/EAGLEerror)   
-        * [EAGLE gerber files](https://github.com/ndm736/ME433_2019/wiki/EAGLEgerber) 
-        * [How to order a PCB](https://github.com/ndm736/ME433_2019/wiki/EAGLEorder)
-    - **Assignment:** [Complete PIC32MX270F256D PCB](https://github.com/ndm736/ME433_2019/wiki/HW3)
--->  
+    - **Due:** 
+        * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)
+    - **Lectures:**
+        *
+    - **Assignment:** 
+        * 
 
 4. **Thursday 4/16/2020**
 <!--  
