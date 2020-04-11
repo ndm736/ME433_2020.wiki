@@ -13,9 +13,10 @@ _(Subject to change)_
     - **Due:** 
         * [Your recipe in the ME433 Kitchen](https://github.com/ndm736/ME433_2020/wiki/kitchen)
     - **Lectures:**
-        * Getting to know the [PIC32MX170F256B](https://www.microchip.com/wwwproducts/en/PIC32MX170F256B) 
-        * Using a [voltage regulator](https://www.st.com/en/power-management/l4931.html)  
-        * [Making a PIC32 circuit from scratch](https://github.com/ndm736/ME433_2020/wiki/PIC32MX170) 
+        * Recap on using [tools](https://youtu.be/fmvRN1_Uxqs)  
+        * Using a [voltage regulator](https://youtu.be/GofhFXlrIYo)  
+        * [Minimum connections](youtube link) for the PIC32MX270F256B
+        * [Programming](youtube link) the PIC32MX270F256B
     - **Assignment:** 
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)  
 
