@@ -6,10 +6,10 @@ Take a look at the [L4931 datasheet](https://www.st.com/resource/en/datasheet/l4
 Note that the nScope needs to have the same ground as the voltage regulator (common ground). It is also a good idea to connect GND and 3.3V to both power rails on your breadboard, we'll use them a lot. 5V will not be used very often, it does not need a power rail.
 
 ### Build the PIC32 circuit
-As you should always do, first draw a circuit diagram of the voltage regulator and [PIC32MX170F256B](http://ww1.microchip.com/downloads/en/DeviceDoc/PIC32MX1XX2XX%20283644-PIN_Datasheet_DS60001168L.pdf). This is a big circuit. 
-* Connect all VDD pins to 3.3V, all VSS pins to GND. Each VDD pin gets a 0.1uF or 1uF capacitor to GND (either value works).
+As you should always do, first draw a circuit diagram of the voltage regulator and [PIC32MX170F256B](http://ww1.microchip.com/downloads/en/DeviceDoc/PIC32MX1XX2XX%20283644-PIN_Datasheet_DS60001168L.pdf). This is a big circuit. [This image](pin cheat sheet) is a useful cheat sheet.
+* Connect all VDD pins to 3.3V, all VSS pins to GND. Each VDD pin gets a 0.1uF or 1uF capacitor to GND (either value works). The capacitor is supposed to be as close to the pins as possible, to suppress noise that might make the PIC turn off if the power line fluctuates. 
 * Connect the VCAP pin to a 10uF capacitor to GND, note that the 10uF capacitor is polarized. 
-* Use the long header pins to connect the MPLAB Snap programmer to the breadboard. Connect the Snap VDD to 3.3V and GND to GND. Connect PGED to PGED1 and PGEC to PGEC1 of the PIC. Connect the Snap MCLR to MCLR of the PIC. 
+* Use the long header pins to connect the [MPLAB Snap programmer](image of snap) to the breadboard. Connect the Snap VDD to 3.3V and GND to GND. Connect PGED to PGED1 and PGEC to PGEC1 of the PIC. Connect the Snap MCLR to MCLR of the PIC. 
 * Connect MCLR to a 10k pull-up resistor and a pushbutton to GND, this is the Reset button. 
 * Connect the PIC OSC1 and OSC2 pins to the outside pins of the [8MHz resonator](https://www.digikey.com/products/en?keywords=490-1212-ND), and the center pin of the resonator to GND. The wires that connect the resonator to the PIC should be the same length and the resonator should be as close to the PIC as you can make it.
 These are the minimum connections necessary to make the PIC work, but with no inputs or outputs it is hard to tell, so we'll add an LED and a User button.
@@ -27,7 +27,7 @@ Find the appropriate pragma values and put them in your code. At this point you 
 
 When the PIC programs successfully, add code that does the following:
 * initializes B4 as input and A4 as output that is initially off.
-* in the infinite loop, if the value of B4 is pushed, turn on A4 for 0.5s, off for 0.5s, on for 0.5s, and off for 0.5s (so two one-second blinks)
+* in the infinite loop, if the value of B4 is pushed, turn on A4 for 0.5s, off for 0.5s, on for 0.5s, and off for 0.5s (so two one-second square wave blinks).
 ** Upload your code to your repo, and take a video of your blinking LED, also showing an nScope trace that proves your LED is on for exactly 0.5s in the video.**
 Remember that the TRISx SFR controls whether a pin is an input (1) or an output (0). The PORTx SFR is read to determine if an input pin is on (1) or off (0). The LATx SFR sets whether an output pin is high (1) or low (0). The function _CP0_SET_TIMER(value) sets the value of the core timer, and _CP0_GET_TIMER() returns the value of the timer, which ticks at half the system clock (we are using 48MHz). Typically a delay function sets the core timer to 0, then in a while loop gets the value of the core timer and compares it to the number of ticks necessary to wait the correct amount of time.
 
