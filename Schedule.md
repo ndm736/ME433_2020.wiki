@@ -16,7 +16,7 @@ _(Subject to change)_
         * Recap on using [tools](https://youtu.be/fmvRN1_Uxqs)  
         * Using a [voltage regulator](https://youtu.be/GofhFXlrIYo)  
         * [Minimum connections](youtube link) for the PIC32MX170F256B
-        * [Programming](youtube link) the PIC32MX170F256B
+        * [Programming](https://youtu.be/BltJe68UPAs) the PIC32MX170F256B
     - **Assignment:** 
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)  
 
