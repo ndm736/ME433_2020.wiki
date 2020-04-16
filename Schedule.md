@@ -26,10 +26,11 @@ _(Subject to change)_
 
 4. **Thursday 4/16/2020**
     - **Lectures:**
-        * Intro to UART
-        * Intro to SPI
-        * Using the SPI DAC
-        * Intro to I2C
+        * [Intro to digital communication](https://youtu.be/xhLmxxCgpP0)
+        * [Intro to UART](youtube link)
+        * [Intro to SPI](youtube link)
+        * [Using the SPI DAC](youtube link)
+        * [Intro to I2C](youtube link)
         * Getting more IO pins using I2C
     - **Assignment:** 
         * Output waveforms using the SPI DAC
