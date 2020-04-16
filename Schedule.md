@@ -29,7 +29,7 @@ _(Subject to change)_
         * [Intro to digital communication](https://youtu.be/xhLmxxCgpP0)
         * [Intro to UART](https://youtu.be/LGs_tnga9Kc) We won't be using the UART, but it makes a good stepping stone to SPI
         * [Intro to SPI](https://youtu.be/bNL6Z6_2a0Y)
-        * [Using the SPI DAC](youtube link)
+        * [Using the SPI DAC](https://youtu.be/0-iUEn8wPMI)
         * [Intro to I2C](youtube link)
         * Getting more IO pins using I2C
     - **Assignment:** 
