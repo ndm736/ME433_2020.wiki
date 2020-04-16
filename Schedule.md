@@ -27,7 +27,7 @@ _(Subject to change)_
 4. **Thursday 4/16/2020**
     - **Lectures:**
         * [Intro to digital communication](https://youtu.be/xhLmxxCgpP0)
-        * [Intro to UART](youtube link)
+        * [Intro to UART](https://youtu.be/LGs_tnga9Kc) We won't be using the UART, but it makes a good stepping stone to SPI
         * [Intro to SPI](youtube link)
         * [Using the SPI DAC](youtube link)
         * [Intro to I2C](youtube link)
