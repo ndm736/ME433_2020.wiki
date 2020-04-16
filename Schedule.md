@@ -23,24 +23,21 @@ _(Subject to change)_
 3. **Tuesday 4/14/2020**
     - **Due:** 
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)
+
+4. **Thursday 4/16/2020**
     - **Lectures:**
         * Intro to UART
         * Intro to SPI
         * Using the SPI DAC
-    - **Assignment:** 
-        * Output waveforms using the SPI DAC
-
-4. **Thursday 4/16/2020**
-    - **Due:** 
-        * Output waveforms using the SPI DAC
-    - **Lectures:**
         * Intro to I2C
         * Getting more IO pins using I2C
     - **Assignment:** 
+        * Output waveforms using the SPI DAC
         * Build the I2C IO expander
 
 5. **Tuesday 4/21/2020**
     - **Due:** 
+        * Output waveforms using the SPI DAC
         * Build the I2C IO expander
     - **Lectures:**
         * I2C OLED display
