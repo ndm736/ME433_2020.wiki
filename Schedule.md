@@ -33,12 +33,12 @@ _(Subject to change)_
         * [Intro to I2C](youtube link)
         * Getting more IO pins using I2C
     - **Assignment:** 
-        * Output waveforms using the SPI DAC
+        * [Output waveforms using the SPI DAC](https://github.com/ndm736/ME433_2020/wiki/HW2)
         * Build the I2C IO expander
 
 5. **Tuesday 4/21/2020**
     - **Due:** 
-        * Output waveforms using the SPI DAC
+        * [Output waveforms using the SPI DAC](https://github.com/ndm736/ME433_2020/wiki/HW2)
         * Build the I2C IO expander
     - **Lectures:**
         * I2C OLED display
