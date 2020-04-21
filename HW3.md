@@ -16,3 +16,7 @@ The chip must be initialized so that GPA7 is an output pin (might as well make a
 
 Set the bits in OLATA to turn the A pins on or off, and read from GPIOB to know if the button is pushed or not. Note that there are no structures like LATAbits. or PORTBbits. built into the code, you'll set all the A pins and read from all the B pins each time you interact with them, so you'l probably need some bitshifting and ANDing and ORing to identify individual bits from the chars.  
 
+To write a message to the MCP23017, do a Start, send the address with the write bit (last bit is 0), send the register you want to change, send the value you want to change it to, and do a Stop.  
+
+To read a message from the MCP23017, do a Start, send the address with the write bit (last bit is 0), send the register you want to read from, do a Restart, send the address with the read bit (last bit is one), recv from the chip, ack with a 0, and do a Stop.  
+
