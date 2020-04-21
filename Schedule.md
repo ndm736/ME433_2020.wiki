@@ -30,32 +30,36 @@ _(Subject to change)_
         * [Intro to UART](https://youtu.be/LGs_tnga9Kc) We won't be using the UART, but it makes a good stepping stone to SPI
         * [Intro to SPI](https://youtu.be/bNL6Z6_2a0Y)
         * [Using the SPI DAC](https://youtu.be/0-iUEn8wPMI)
-        * [Intro to I2C](youtube link)
-        * Getting more IO pins using I2C
     - **Assignment:** 
         * [Output waveforms using the SPI DAC](https://github.com/ndm736/ME433_2020/wiki/HW2)
-        * Build the I2C IO expander
 
 5. **Tuesday 4/21/2020**
     - **Due:** 
         * [Output waveforms using the SPI DAC](https://github.com/ndm736/ME433_2020/wiki/HW2)
-        * Build the I2C IO expander
     - **Lectures:**
-        * I2C OLED display
+        * [Intro to I2C](youtube link)
+        * [Getting more IO pins using the MCP23017](youtube link)
+        * [Using the SSD1306 I2C OLED display](youtube link)
+        * [Writing text to the SSD1306 display](youtube link)
     - **Assignment:** 
-        * Display
+        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2020/wiki/HW3)
+        * [Text on the SSD1306 I2C Display](https://github.com/ndm736/ME433_2020/wiki/HW4)
 
 6. **Thursday 4/23/2020**
     - **Due:** 
-        * Display
+        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2020/wiki/HW3)
+        * [Text on the SSD1306 I2C Display](https://github.com/ndm736/ME433_2020/wiki/HW4)
     - **Lectures:**
-        * IMU
+        * [Reading the IMU using I2C](youtube link)
+        * [Addressable color LEDs](youtube link)
     - **Assignment:** 
-        * IMU
+        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW5)
+        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW6)
 
 7. **Tuesday 4/28/2020**
     - **Due:** 
-        * IMU
+        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW5)
+        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW6)
     - **Lectures:**
         * file system and sd card
     - **Assignment:** 
