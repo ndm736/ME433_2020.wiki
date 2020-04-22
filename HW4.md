@@ -4,7 +4,7 @@ The pixels can either be on or off, so there is no control over color or brightn
 
 This display has 3 downsides: low resolution, I2C communication, and no reset pin. The SSD1306 can communicate with SPI, and it has a reset pin, but this particular breakout board did not make those available, so we'll have to use I2C and a heartbeat to know if the communication is stuck.  
 
-Take a look at the [SSD1306 sample code](github link) which uses the functions from the [I2C sample code](github link). I referenced code written for various Arduino boards to figure out how to initialize the registers to make the display turn on, those are set using ssd1306_setup(). The setup function contains a short delay at the beginning, the display seems to need a little time to settle after getting power before you start talking to it.  
+Take a look at the [SSD1306 sample code](github link) which uses the functions from the [I2C sample code](https://github.com/ndm736/ME433_2020/tree/master/i2c). I referenced code written for various Arduino boards to figure out how to initialize the registers to make the display turn on, those are set using ssd1306_setup(). The setup function contains a short delay at the beginning, the display seems to need a little time to settle after getting power before you start talking to it.  
 
 The ssd1306.c file contains an array of 512 unsigned chars. The bits in this array represent what the display will show when you call the ssd1306_update() function. Update takes about 1/80th of a second, which is fine for out purposes, but considering the low resolution of the screen it isn't really too impressive.  
 
