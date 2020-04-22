@@ -8,7 +8,7 @@ Connect the MCP23017 Vdd to 3.3V and Vss to GND. Connect the RESET pin to 3.3V. 
 
 To test the chip, add an LED and a 330 ohm resistor to GND from pin GPA7, and add a button from pin GPB0 to GND with a 10k pull-up resistor.  
 
-Add the [I2C sample code](code link) to your project. The goal is to read from GPB0, and if the button is pushed, turn on GPA7, else turn off GPA7. Blink the LED that is connected directly to the PIC at some frequency as a heart-beat, so that you know the PIC is running. Upload your finished code into a folder called HW3 in your repo and submit a link and a demo video on Canvas.  
+Add the [I2C sample code](https://github.com/ndm736/ME433_2020/tree/master/i2c) to your project. The goal is to read from GPB0, and if the button is pushed, turn on GPA7, else turn off GPA7. Blink the LED that is connected directly to the PIC at some frequency as a heart-beat, so that you know the PIC is running. Upload your finished code into a folder called HW3 in your repo and submit a link and a demo video on Canvas.  
 
 I2C is very tricky to debug because it is hard to tell if the chip initialization, the read function, or the write function is the problem. Break the assignment into 2 parts: chip initialization and blink the LED on GPA7, then read from GBB0 and control GPA7.  
 
