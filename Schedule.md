@@ -37,7 +37,7 @@ _(Subject to change)_
     - **Due:** 
         * [Output waveforms using the SPI DAC](https://github.com/ndm736/ME433_2020/wiki/HW2)
     - **Lectures:**
-        * [Intro to I2C](youtube link)
+        * [Intro to I2C](https://youtu.be/t_cRklb0nw4)
         * [Getting more IO pins using the MCP23017](youtube link)
         * [Using the SSD1306 I2C OLED display](youtube link)
         * [Writing text to the SSD1306 display](youtube link)
