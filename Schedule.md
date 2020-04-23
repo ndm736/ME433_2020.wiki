@@ -39,7 +39,7 @@ _(Subject to change)_
     - **Lectures:**
         * [Intro to I2C](https://youtu.be/t_cRklb0nw4)
         * [Getting more IO pins using the MCP23017](https://youtu.be/aSqQmRLFnd0)
-        * [Using the SSD1306 I2C OLED display](youtube link)
+        * [Using the SSD1306 I2C OLED display](https://youtu.be/F6LFSSA6TWw)
         * [Writing text to the SSD1306 display](youtube link)
     - **Assignment:** 
         * [Build the I2C IO expander](https://github.com/ndm736/ME433_2020/wiki/HW3)
