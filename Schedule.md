@@ -50,16 +50,16 @@ _(Subject to change)_
         * [Build the I2C IO expander](https://github.com/ndm736/ME433_2020/wiki/HW3)
         * [Text on the SSD1306 I2C Display](https://github.com/ndm736/ME433_2020/wiki/HW4)
     - **Lectures:**
-        * [Reading the IMU using I2C](youtube link)
         * [Addressable color LEDs](youtube link)
+        * [Reading the IMU using I2C](youtube link)
     - **Assignment:** 
-        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW5)
-        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW6)
+        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW5)
+        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
 
 7. **Tuesday 4/28/2020**
     - **Due:** 
-        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW5)
-        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW6)
+        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW5)
+        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
     - **Lectures:**
         * file system and sd card
     - **Assignment:** 
