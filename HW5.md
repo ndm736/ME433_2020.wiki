@@ -14,4 +14,11 @@ The PIC does not have a peripheral like UART or I2C that can control the WS2812B
 
 There are lots of ways to manage the pin timing, using the core timer or the fact that each system clock cycle is a set amount of time and Nop()ing to do the delay. We will use Timer2 to make the delays, and a preallocated array to store the values of the bits. There is not enough time in between sending the bits to calculate what the next bit is, so we will convert the desired colors into an array of bits, then loop through the array every time we update the colors.  
 
-Take a look at the [ws2812b sample code](git link), which is half complete, with comments that describe what you need to finish. The h file contains a structure to link the red, green, and blue together, which will make it easier to pass color variables between functions. 
+Take a look at the [ws2812b sample code](git link), which is half complete, with comments that describe what you need to finish. The h file contains a structure to link the red, green, and blue together, which will make it easier to pass color variables between functions. The c file contains ws2812b_setup(), where you need to initialize Timer2 to be 48MHz, and initialize the pin you want to use.  
+
+ws2812b_setColor() is the main function. The function takes as input an array of colors and the number of WS2812Bs in the circuit. In the function, you need to loop through each pixel in each color, and into another array, save the time in Timer2 ticks at which the pin should invert to blink out the highs and lows to make the logic Ones and Zeros. Once this array is made, it is a simple process to set Timer2 to start at 0, and inside a loop wait for the timer value to hit each array value, and when it does invert the pin. The while loop adds some extra cycles, which could knock the timing off, so the LOWTIME and HIGHTIME constants are adjustable. **The hard part here is that the nScope is not quite fast enough to see the bits at full speed. To debug, I made all the delays 10x longer, to check if my bits matched my color bits, and then went back to full speed to see if the WS2812B output the right color.**  
+
+Once you can set the colors, use the HSBtoRGB() function to generate a changing array rainbow of colors to display on your LEDs.  
+
+Upload your code in a folder called HW5, and make a demonstration video to upload to Canvas.  
+
