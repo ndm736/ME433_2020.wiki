@@ -18,7 +18,7 @@ Set the bits in OLATA to turn the A pins on or off, and read from GPIOB to know 
 
 To write a message to the MCP23017, do a Start, send the address with the write bit (last bit is 0), send the register you want to change, send the value you want to change it to, and do a Stop.  
 
-To read a message from the MCP23017, do a Start, send the address with the write bit (last bit is 0), send the register you want to read from, do a Restart, send the address with the read bit (last bit is 1), recv from the chip, ack with a 0, and do a Stop.  
+To read a message from the MCP23017, do a Start, send the address with the write bit (last bit is 0), send the register you want to read from, do a Restart, send the address with the read bit (last bit is 1), recv from the chip, ack with a 1, and do a Stop. (If you ack with a 0, the chip expects you to immediately do another read. We'll use that feature with another chip).  
 
 I suggest writing general purpose write and read functions, like void setPin(unsigned char address, unsigned char register, unsigned char value), and unsigned char readPin(unsigned char address, unsigned char register), we'll use them or similar functions in future assignments.  
 
