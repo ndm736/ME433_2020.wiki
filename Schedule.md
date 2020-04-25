@@ -50,7 +50,7 @@ _(Subject to change)_
         * [Build the I2C IO expander](https://github.com/ndm736/ME433_2020/wiki/HW3)
         * [Text on the SSD1306 I2C Display](https://github.com/ndm736/ME433_2020/wiki/HW4)
     - **Lectures:**
-        * [Addressable color LEDs](youtube link)
+        * [Addressable color LEDs](https://youtu.be/lsxKl8MWMEk)
         * [Reading the IMU using I2C](youtube link)
     - **Assignment:** 
         * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW5)
