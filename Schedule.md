@@ -51,26 +51,26 @@ _(Subject to change)_
         * [Text on the SSD1306 I2C Display](https://github.com/ndm736/ME433_2020/wiki/HW4)
     - **Lectures:**
         * [Addressable color LEDs](https://youtu.be/lsxKl8MWMEk)
-        * [Reading the IMU using I2C](youtube link)
     - **Assignment:** 
         * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW5)
-        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
 
 7. **Tuesday 4/28/2020**
     - **Due:** 
         * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW5)
-        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
     - **Lectures:**
-        * file system and sd card
+        * [Reading the IMU using I2C](youtube link)
     - **Assignment:** 
-        * sd card data logger
+        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
 
 8. **Thursday 4/30/2020**
     - **Due:** 
+        * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
         * sd card data logger
     - **Lectures:**
+        * file system and sd card
         * Vibration motor
     - **Assignment:** 
+        * sd card data logger
         * Vibration motor frequency analysis
 
 9. **Tuesday 5/5/2020**
