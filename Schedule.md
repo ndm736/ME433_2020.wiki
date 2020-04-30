@@ -65,7 +65,17 @@ _(Subject to change)_
 8. **Thursday 4/30/2020**
     - **Due:** 
         * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
-        * sd card data logger
+    - **Lectures:**
+        * [capacitive touch](youtube link)
+        * [real time clock and calendar](youtube link)
+    - **Assignment:** 
+        * [cap touch buttons](HW7)
+        * [rtcc](HW8)
+
+9. **Tuesday 5/5/2020**
+     - **Due:** 
+        * [cap touch buttons](HW7)
+        * [rtcc](HW8)
     - **Lectures:**
         * file system and sd card
         * Vibration motor
@@ -73,38 +83,31 @@ _(Subject to change)_
         * sd card data logger
         * Vibration motor frequency analysis
 
-9. **Tuesday 5/5/2020**
-<!--  
-    - **Due:** [HW8 - Harmony](https://github.com/ndm736/ME433_2019/wiki/HW8)  
-    - **In class:** 
-        * [Touchscreen](https://github.com/ndm736/ME433_2019/wiki/touchscreen) 
-    - **Assignment:** [HW9 - LCD touchscreen](https://github.com/ndm736/ME433_2019/wiki/HW9)
--->    
-
 10. **Thursday 5/7/2020**
-<!--  
-    - **Due:** [HW9 - LCD touchscreen](https://github.com/ndm736/ME433_2019/wiki/HW9)  
-    - **In class:**    
-        * [USB](https://github.com/ndm736/ME433_2019/wiki/USB)
-        * [CDC](https://github.com/ndm736/ME433_2019/wiki/CDC)  
-    - **Assignment:** [HW10 - USB CDC](https://github.com/ndm736/ME433_2019/wiki/HW10)
---> 
+    - **Due:** 
+        * sd card data logger
+        * Vibration motor frequency analysis
+    - **Lectures:**
+        * I2S DAC
+    - **Assignment:** 
+        * play a song
  
 11. **Tuesday 5/12/2020**
-<!--  
-    - **Due:** [HW10 - USB CDC](https://github.com/ndm736/ME433_2019/wiki/HW10)  
-    - **In class:**
-        * [DSP](https://github.com/ndm736/ME433_2019/wiki/DSP) 
-    - **Assignment:** [HW11 - DSP](https://github.com/ndm736/ME433_2019/wiki/HW11)
---> 
+    - **Due:** 
+        * play a song
+    - **Lectures:**
+        * I2S microphone
+        * external RAM
+    - **Assignment:** 
+        * record a sound bite
 
 12. **Thursday 5/14/2020**
-<!--  
-    - **Due:** [HW11 - DSP](https://github.com/ndm736/ME433_2019/wiki/HW11) 
-    - **In class:** 
-        * [HID](https://github.com/ndm736/ME433_2019/wiki/HID)  
-    - **Assignment:** [HW12 - USB mouse](https://github.com/ndm736/ME433_2019/wiki/HW12)
---> 
+    - **Due:** 
+        * record a sound bite
+    - **Lectures:**
+        * audio effects
+    - **Assignment:** 
+        * audio effects
 
 13. **Tuesday 5/19/2020**
 <!--  
