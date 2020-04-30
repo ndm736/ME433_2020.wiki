@@ -58,7 +58,7 @@ _(Subject to change)_
     - **Due:** 
         * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW5)
     - **Lectures:**
-        * [Reading the IMU using I2C](youtube link)
+        * [Reading the IMU using I2C](https://youtu.be/to7Ir_EsIUE)
     - **Assignment:** 
         * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
 
