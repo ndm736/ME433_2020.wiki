@@ -38,7 +38,9 @@ Also note, if you wanted to read only the accelerometer data, you could use the 
 
 Many I2C chips allow you to read data out like this, as long as the registers you need are sequential.  
 
-Print the 7 signed short values to your display and double check that they make sense. With a 2g sensitivity and Z facing up, the Z acceleration value should be about -16383, and the X and Y acceleration values should be about 0. When not moving, the X Y and Z gyro values should be about 0.  
+Print the 7 signed short values to your display and double check that they make sense. With a 2g sensitivity and Z facing up, the Z acceleration value should be about -16383, and the X and Y acceleration values should be about 0. When not moving, the X Y and Z gyro values should be about 0. The temperature value should increase if you touch the chip to warm it up, if you want you can do the math to display the temperature in degree C (a value of 0 is 25 deg C, a value of -32767 is -40 deg C, a value of 32767 is 85 deg C). All of the values should fluctuate a little, and have some slight bias. We will investigate these further later on.  
+
+The last thing to do it make a graphic display to show how level the chip is (an inclinometer). Use the X and Y acceleration values to draw bars along a Cartesian map on your display. The larger the magnitude, the long 
 
 
 
