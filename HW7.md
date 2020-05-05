@@ -1,0 +1,5 @@
+The PIC32MX100 and PIC32MX200 series contain a special peripheral for measuring capacitance called the Charge Time Measurement Unit, or CTMU. You can read about the capabilities of the CTMU in the [Family Reference Manual Chapter for the CTMU](http://ww1.microchip.com/downloads/en/DeviceDoc/61167B.pdf).  
+
+The method of detecting if someone is touching a conductor is to detect a change in relative capacitance. If the conductor is hanging out in space, it has a natural capacitance to ground, related to the size of the conductor, the distance from ground, and the properties of the material separating them. When another conductive body approaches, like your finger, another capacitor is created, and changes the total capacitance of the system.  
+
+The CTMU detects relative changes in capacitance by applying a constant current to the conductor, waiting a fixed amount of time, and then measuring the voltage. The 
