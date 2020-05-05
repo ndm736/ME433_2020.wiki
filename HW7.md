@@ -6,5 +6,7 @@ The CTMU detects relative changes in capacitance by applying a constant current 
 
 This means we will need to use the analog to digital converter (ADC), so some sample code to initialize and read any of the AN pins is [here](git link). Remember to set the ANSEL bit for the pin you are reading to 1 to enable the analog capability of the pin. The ADC works by sampling the voltage for a short time, then converting it to a 10 bit number (0-1023). There are many modes in the ADC setup to make this happen automatically, but this sample code uses the most manual method and the core timer for timing.  
 
-The CTMU pins are labeled CTED. Lets use CTED13 (pin B2) and AN5 (pin B3) for our button.  
+The CTMU works by pushing current out of the selected AN pin. We will add extra functions to the ADC library to read from the ADC after charging the pin with the CTMU.  
+
+Make a slider [application note](http://ww1.microchip.com/downloads/en/appnotes/01250a.pdf)
 
