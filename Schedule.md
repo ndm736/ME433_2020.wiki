@@ -65,6 +65,8 @@ _(Subject to change)_
 8. **Thursday 4/30/2020**
     - **Due:** 
         * [Read from the IMU](https://github.com/ndm736/ME433_2020/wiki/HW6)
+
+9. **Tuesday 5/5/2020**
     - **Lectures:**
         * [capacitive touch](youtube link)
         * [real time clock and calendar](youtube link)
@@ -72,7 +74,7 @@ _(Subject to change)_
         * [cap touch buttons](HW7)
         * [rtcc](HW8)
 
-9. **Tuesday 5/5/2020**
+10. **Thursday 5/7/2020**
      - **Due:** 
         * [cap touch buttons](HW7)
         * [rtcc](HW8)
@@ -82,8 +84,8 @@ _(Subject to change)_
     - **Assignment:** 
         * sd card data logger
         * Vibration motor frequency analysis
-
-10. **Thursday 5/7/2020**
+ 
+11. **Tuesday 5/12/2020**
     - **Due:** 
         * sd card data logger
         * Vibration motor frequency analysis
@@ -91,8 +93,8 @@ _(Subject to change)_
         * I2S DAC
     - **Assignment:** 
         * play a song
- 
-11. **Tuesday 5/12/2020**
+
+12. **Thursday 5/14/2020**
     - **Due:** 
         * play a song
     - **Lectures:**
@@ -101,7 +103,7 @@ _(Subject to change)_
     - **Assignment:** 
         * record a sound bite
 
-12. **Thursday 5/14/2020**
+13. **Tuesday 5/19/2020**
     - **Due:** 
         * record a sound bite
     - **Lectures:**
@@ -109,7 +111,6 @@ _(Subject to change)_
     - **Assignment:** 
         * audio effects
 
-13. **Tuesday 5/19/2020**
 <!--  
     - **Due:** [HW12 - USB mouse](https://github.com/ndm736/ME433_2019/wiki/HW12)  
     - **In class:** 
