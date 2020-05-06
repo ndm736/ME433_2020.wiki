@@ -68,7 +68,7 @@ _(Subject to change)_
 
 9. **Tuesday 5/5/2020**
     - **Lectures:**
-        * [capacitive touch](youtube link)
+        * [capacitive touch](https://youtu.be/bket51KPXn4)
         * [real time clock and calendar](youtube link)
     - **Assignment:** 
         * [cap touch buttons](HW7)
