@@ -69,33 +69,33 @@ _(Subject to change)_
 9. **Tuesday 5/5/2020**
     - **Lectures:**
         * [capacitive touch](https://youtu.be/bket51KPXn4)
-        * [real time clock and calendar](youtube link)
     - **Assignment:** 
         * [cap touch buttons](HW7)
-        * [rtcc](HW8)
 
 10. **Thursday 5/7/2020**
      - **Due:** 
         * [cap touch buttons](HW7)
-        * [rtcc](HW8)
     - **Lectures:**
+        * [real time clock and calendar](youtube link)
         * file system and sd card
-        * Vibration motor
     - **Assignment:** 
+        * [what time is it](HW8)
         * sd card data logger
-        * Vibration motor frequency analysis
  
 11. **Tuesday 5/12/2020**
     - **Due:** 
+        * [what time is it](HW8)
         * sd card data logger
-        * Vibration motor frequency analysis
     - **Lectures:**
+        * Vibration motor
         * I2S DAC
     - **Assignment:** 
+        * Vibration motor frequency analysis
         * play a song
 
 12. **Thursday 5/14/2020**
     - **Due:** 
+        * Vibration motor frequency analysis
         * play a song
     - **Lectures:**
         * I2S microphone
