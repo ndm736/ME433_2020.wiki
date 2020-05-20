@@ -75,88 +75,61 @@ _(Subject to change)_
 10. **Thursday 5/7/2020**
      - **Due:** 
         * [cap touch buttons](HW7)
-    - **Lectures:**
-        * [real time clock and calendar](youtube link)
-        * file system and sd card
-    - **Assignment:** 
-        * [what time is it](HW8)
-        * sd card data logger
  
 11. **Tuesday 5/12/2020**
-    - **Due:** 
-        * [what time is it](HW8)
-        * sd card data logger
-    - **Lectures:**
-        * Vibration motor
-        * I2S DAC
-    - **Assignment:** 
-        * Vibration motor frequency analysis
-        * play a song
+     - catch up
 
 12. **Thursday 5/14/2020**
-    - **Due:** 
-        * Vibration motor frequency analysis
-        * play a song
-    - **Lectures:**
-        * I2S microphone
-        * external RAM
-    - **Assignment:** 
-        * record a sound bite
+     - catch up
 
 13. **Tuesday 5/19/2020**
-    - **Due:** 
-        * record a sound bite
     - **Lectures:**
-        * audio effects
+        * [real time clock and calendar](youtube link)
     - **Assignment:** 
-        * audio effects
-
-<!--  
-    - **Due:** [HW12 - USB mouse](https://github.com/ndm736/ME433_2019/wiki/HW12)  
-    - **In class:** 
-        * [CAD](https://github.com/ndm736/ME433_2019/wiki/CAD)  
-        * [3d printing](https://github.com/ndm736/ME433_2019/wiki/3DPrinting)  
-        * [Laser cutting](https://github.com/ndm736/ME433_2019/wiki/LaserCutting)
-    - **Assignment:** [HW13 - CAD Designs](https://github.com/ndm736/ME433_2019/wiki/HW13)
--->  
+        * [what time is it](HW8)
 
 14. **Thursday 5/21/2020**
-<!--  
-    - **Due:** [HW13 - CAD Designs](https://github.com/ndm736/ME433_2019/wiki/HW13)  
-    - **In class:**     
-        * Laser cutter and 3d printer training  
-    - **Assignment:** [HW14 - Laser cut and print demo](https://github.com/ndm736/ME433_2019/wiki/HW14)
--->    
+    - **Due:** 
+        * [what time is it](HW8)
+    - **Lectures:**
+        * [vibration motor](youtube link)
+        * [sd card data logger](youtube link)
+    - **Assignment:** 
+        * [Vibration motor frequency analysis](HW9)
 
 15. **Tuesday 5/26/2020**
-<!--
-    - **Due:** [HW14 - Laser cut and print demo](https://github.com/ndm736/ME433_2019/wiki/HW14)  
-    - **In class:**    
-        * Office hours 
-    - **Assignment:** Get your git up to date
--->      
+    - **Due:** 
+        * [Vibration motor frequency analysis](HW9)
+    - **Lectures:**
+        * [I2S DAC](youtube link)
+    - **Assignment:** 
+        * [play a song](HW10)
 
 16. **Thursday 5/28/2020**
-<!--    
-    - **In class:**    
-        * Introduction to the final project
-    - **Assignment:** Get your git up to date
--->
+    - **Due:** 
+        * [play a song](HW10)
+    - **Lectures:**
+        * [external RAM](youtube link)
+        * [I2S microphone](youtube link)
+    - **Assignment:** 
+        * [record a sound bite](HW11)
 
 17. **Tuesday 6/2/2020**
-<!--  
-    - **In class:** 
-        * [Motors and control](https://github.com/ndm736/ME433_2019/wiki/MotorControl)
-    - **Assignment:** [HW15 - Plotting, PWM, and Interrupts](https://github.com/ndm736/ME433_2019/wiki/HW15)
--->  
+    - **Due:** 
+        * [record a sound bite](HW11)
+    - **Lectures:**
+        * [audio effects](youtube link)
+    - **Assignment:** 
+        * [change your voice](HW12)
 
 18. **Thursday 6/4/2020**
-<!--  
-    - **Due:** [HW15 - Plotting, PWM, and Interrupts](https://github.com/ndm736/ME433_2019/wiki/HW15)    
-    - **In class:**    
-        * [PCB design](https://github.com/ndm736/ME433_2019/wiki/PCBdesign2019)
-        * [Tech Cup](https://github.com/ndm736/ME433_2019/wiki/TechCup2019)
-    - **Assignment:** [HW16 - Tech Cup](https://github.com/ndm736/ME433_2019/wiki/HW16)
--->  
+    - **Due:** 
+        * [change your voice](HW12)
+    - **Lectures specific to the Final Project Options:**
+        * [Slider Game](youtube link)
+        * [Eagle CAD](youtube link)
+        * [Pulse Counter](youtube link)
+    - **Assignment:** 
+        * [Final Project Options](HW13)
 
 **All Git content and Canvas demo videos are due by Thursday, June 11, at 5pm.**  
