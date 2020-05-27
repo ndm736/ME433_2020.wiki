@@ -90,7 +90,7 @@ _(Subject to change)_
 
 15. **Tuesday 5/26/2020**
     - **Lectures:**
-        * [real time clock and calendar](youtube link)
+        * [real time clock and calendar](https://youtu.be/w8rx18XlZUQ)
     - **Assignment:** 
         * [what time is it](HW8)
 
