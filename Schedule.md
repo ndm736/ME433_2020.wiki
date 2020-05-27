@@ -83,53 +83,45 @@ _(Subject to change)_
      - catch up
 
 13. **Tuesday 5/19/2020**
+     - catch up
+
+14. **Thursday 5/21/2020**
+     - catch up
+
+15. **Tuesday 5/26/2020**
     - **Lectures:**
         * [real time clock and calendar](youtube link)
     - **Assignment:** 
         * [what time is it](HW8)
 
-14. **Thursday 5/21/2020**
+16. **Thursday 5/28/2020**
     - **Due:** 
         * [what time is it](HW8)
     - **Lectures:**
-        * [vibration motor](youtube link)
-        * [sd card data logger](youtube link)
-    - **Assignment:** 
-        * [Vibration motor frequency analysis](HW9)
-
-15. **Tuesday 5/26/2020**
-    - **Due:** 
-        * [Vibration motor frequency analysis](HW9)
-    - **Lectures:**
+        * [sd card file system](youtube link)
         * [I2S DAC](youtube link)
     - **Assignment:** 
-        * [play a song](HW10)
+        * [play a song](HW9)
 
-16. **Thursday 5/28/2020**
+17. **Tuesday 6/2/2020**
     - **Due:** 
-        * [play a song](HW10)
+        * [play a song](HW9)
     - **Lectures:**
         * [external RAM](youtube link)
         * [I2S microphone](youtube link)
     - **Assignment:** 
-        * [record a sound bite](HW11)
-
-17. **Tuesday 6/2/2020**
-    - **Due:** 
-        * [record a sound bite](HW11)
-    - **Lectures:**
-        * [audio effects](youtube link)
-    - **Assignment:** 
-        * [change your voice](HW12)
+        * [record a sound bite](HW10)
 
 18. **Thursday 6/4/2020**
     - **Due:** 
-        * [change your voice](HW12)
-    - **Lectures specific to the Final Project Options:**
-        * [Slider Game](youtube link)
-        * [Eagle CAD](youtube link)
-        * [Pulse Counter](youtube link)
-    - **Assignment:** 
-        * [Final Project Options](HW13)
+        * [record a sound bite](HW10)
+    - **Lectures:**
+        * [playing with sound](youtube link)
+        * [playing a game](youtube link)
+        * [tracking your motion](youtube link)
+    - **Final Assignment: Pick just one** 
+        * [real time sound effects](HW11A)
+        * [jumping game](HW11B)
+        * [step counter](HW11C)
 
 **All Git content and Canvas demo videos are due by Thursday, June 11, at 5pm.**  
